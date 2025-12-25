@@ -1,0 +1,199 @@
+C:\Users\OGR\source\repos\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\Hasta Takip sistemi.exe
+C:\Users\OGR\source\repos\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\Hasta Takip sistemi.deps.json
+C:\Users\OGR\source\repos\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\Hasta Takip sistemi.runtimeconfig.json
+C:\Users\OGR\source\repos\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\Hasta Takip sistemi.dll
+C:\Users\OGR\source\repos\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\Hasta Takip sistemi.pdb
+C:\Users\OGR\source\repos\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\BouncyCastle.Cryptography.dll
+C:\Users\OGR\source\repos\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\Google.Protobuf.dll
+C:\Users\OGR\source\repos\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\Guna.UI2.dll
+C:\Users\OGR\source\repos\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\K4os.Compression.LZ4.dll
+C:\Users\OGR\source\repos\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\K4os.Compression.LZ4.Streams.dll
+C:\Users\OGR\source\repos\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\K4os.Hash.xxHash.dll
+C:\Users\OGR\source\repos\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\MySql.Data.dll
+C:\Users\OGR\source\repos\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+C:\Users\OGR\source\repos\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\System.Management.dll
+C:\Users\OGR\source\repos\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\System.Text.Encodings.Web.dll
+C:\Users\OGR\source\repos\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\System.Text.Json.dll
+C:\Users\OGR\source\repos\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\ZstdSharp.dll
+C:\Users\OGR\source\repos\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\runtimes\win-x64\native\comerr64.dll
+C:\Users\OGR\source\repos\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\runtimes\win-x64\native\gssapi64.dll
+C:\Users\OGR\source\repos\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\runtimes\win-x64\native\k5sprt64.dll
+C:\Users\OGR\source\repos\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\runtimes\win-x64\native\krb5_64.dll
+C:\Users\OGR\source\repos\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\runtimes\win-x64\native\krbcc64.dll
+C:\Users\OGR\source\repos\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\runtimes\win\lib\net7.0\System.Management.dll
+C:\Users\OGR\source\repos\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+C:\Users\OGR\source\repos\Hasta Takip sistemi\Hasta Takip sistemi\obj\Debug\net8.0-windows\Hasta Takip sistemi.csproj.AssemblyReference.cache
+C:\Users\OGR\source\repos\Hasta Takip sistemi\Hasta Takip sistemi\obj\Debug\net8.0-windows\Hasta_Takip_sistemi.Baslangıc.resources
+C:\Users\OGR\source\repos\Hasta Takip sistemi\Hasta Takip sistemi\obj\Debug\net8.0-windows\Hasta Takip sistemi.csproj.GenerateResource.cache
+C:\Users\OGR\source\repos\Hasta Takip sistemi\Hasta Takip sistemi\obj\Debug\net8.0-windows\Hasta Takip sistemi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\OGR\source\repos\Hasta Takip sistemi\Hasta Takip sistemi\obj\Debug\net8.0-windows\Hasta Takip sistemi.AssemblyInfoInputs.cache
+C:\Users\OGR\source\repos\Hasta Takip sistemi\Hasta Takip sistemi\obj\Debug\net8.0-windows\Hasta Takip sistemi.AssemblyInfo.cs
+C:\Users\OGR\source\repos\Hasta Takip sistemi\Hasta Takip sistemi\obj\Debug\net8.0-windows\Hasta Takip sistemi.csproj.CoreCompileInputs.cache
+C:\Users\OGR\source\repos\Hasta Takip sistemi\Hasta Takip sistemi\obj\Debug\net8.0-windows\Hasta Ta.C9B41AA8.Up2Date
+C:\Users\OGR\source\repos\Hasta Takip sistemi\Hasta Takip sistemi\obj\Debug\net8.0-windows\Hasta Takip sistemi.dll
+C:\Users\OGR\source\repos\Hasta Takip sistemi\Hasta Takip sistemi\obj\Debug\net8.0-windows\refint\Hasta Takip sistemi.dll
+C:\Users\OGR\source\repos\Hasta Takip sistemi\Hasta Takip sistemi\obj\Debug\net8.0-windows\Hasta Takip sistemi.pdb
+C:\Users\OGR\source\repos\Hasta Takip sistemi\Hasta Takip sistemi\obj\Debug\net8.0-windows\Hasta Takip sistemi.genruntimeconfig.cache
+C:\Users\OGR\source\repos\Hasta Takip sistemi\Hasta Takip sistemi\obj\Debug\net8.0-windows\ref\Hasta Takip sistemi.dll
+C:\Users\OGR\source\repos\Hasta Takip sistemi\Hasta Takip sistemi\obj\Debug\net8.0-windows\Hasta_Takip_sistemi.Login.resources
+C:\Users\OGR\source\repos\Hasta Takip sistemi\Hasta Takip sistemi\obj\Debug\net8.0-windows\Hasta_Takip_sistemi.Ane_Menü.resources
+G:\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\Hasta Takip sistemi.exe
+G:\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\Hasta Takip sistemi.deps.json
+G:\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\Hasta Takip sistemi.runtimeconfig.json
+G:\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\Hasta Takip sistemi.dll
+G:\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\Hasta Takip sistemi.pdb
+G:\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\BouncyCastle.Cryptography.dll
+G:\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\Google.Protobuf.dll
+G:\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\Guna.UI2.dll
+G:\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\K4os.Compression.LZ4.dll
+G:\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\K4os.Compression.LZ4.Streams.dll
+G:\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\K4os.Hash.xxHash.dll
+G:\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\MySql.Data.dll
+G:\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+G:\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\System.Management.dll
+G:\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\System.Text.Encodings.Web.dll
+G:\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\System.Text.Json.dll
+G:\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\ZstdSharp.dll
+G:\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\runtimes\win-x64\native\comerr64.dll
+G:\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\runtimes\win-x64\native\gssapi64.dll
+G:\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\runtimes\win-x64\native\k5sprt64.dll
+G:\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\runtimes\win-x64\native\krb5_64.dll
+G:\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\runtimes\win-x64\native\krbcc64.dll
+G:\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\runtimes\win\lib\net7.0\System.Management.dll
+G:\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+G:\Hasta Takip sistemi\Hasta Takip sistemi\obj\Debug\net8.0-windows\Hasta Takip sistemi.csproj.AssemblyReference.cache
+G:\Hasta Takip sistemi\Hasta Takip sistemi\obj\Debug\net8.0-windows\Hasta_Takip_sistemi.Ane_Menü.resources
+G:\Hasta Takip sistemi\Hasta Takip sistemi\obj\Debug\net8.0-windows\Hasta_Takip_sistemi.Baslangıc.resources
+G:\Hasta Takip sistemi\Hasta Takip sistemi\obj\Debug\net8.0-windows\Hasta_Takip_sistemi.Login.resources
+G:\Hasta Takip sistemi\Hasta Takip sistemi\obj\Debug\net8.0-windows\Hasta Takip sistemi.csproj.GenerateResource.cache
+G:\Hasta Takip sistemi\Hasta Takip sistemi\obj\Debug\net8.0-windows\Hasta Takip sistemi.GeneratedMSBuildEditorConfig.editorconfig
+G:\Hasta Takip sistemi\Hasta Takip sistemi\obj\Debug\net8.0-windows\Hasta Takip sistemi.AssemblyInfoInputs.cache
+G:\Hasta Takip sistemi\Hasta Takip sistemi\obj\Debug\net8.0-windows\Hasta Takip sistemi.AssemblyInfo.cs
+G:\Hasta Takip sistemi\Hasta Takip sistemi\obj\Debug\net8.0-windows\Hasta Takip sistemi.csproj.CoreCompileInputs.cache
+G:\Hasta Takip sistemi\Hasta Takip sistemi\obj\Debug\net8.0-windows\Hasta Ta.C9B41AA8.Up2Date
+G:\Hasta Takip sistemi\Hasta Takip sistemi\obj\Debug\net8.0-windows\Hasta Takip sistemi.dll
+G:\Hasta Takip sistemi\Hasta Takip sistemi\obj\Debug\net8.0-windows\refint\Hasta Takip sistemi.dll
+G:\Hasta Takip sistemi\Hasta Takip sistemi\obj\Debug\net8.0-windows\Hasta Takip sistemi.pdb
+G:\Hasta Takip sistemi\Hasta Takip sistemi\obj\Debug\net8.0-windows\Hasta Takip sistemi.genruntimeconfig.cache
+G:\Hasta Takip sistemi\Hasta Takip sistemi\obj\Debug\net8.0-windows\ref\Hasta Takip sistemi.dll
+G:\Hasta Takip sistemi\Hasta Takip sistemi\obj\Debug\net8.0-windows\Hasta_Takip_sistemi.Properties.Resources.resources
+F:\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\Hasta Takip sistemi.exe
+F:\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\Hasta Takip sistemi.deps.json
+F:\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\Hasta Takip sistemi.runtimeconfig.json
+F:\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\Hasta Takip sistemi.dll
+F:\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\Hasta Takip sistemi.pdb
+F:\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\BouncyCastle.Cryptography.dll
+F:\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\Google.Protobuf.dll
+F:\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\Guna.UI2.dll
+F:\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\K4os.Compression.LZ4.dll
+F:\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\K4os.Compression.LZ4.Streams.dll
+F:\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\K4os.Hash.xxHash.dll
+F:\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\MySql.Data.dll
+F:\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+F:\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\System.Management.dll
+F:\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\System.Text.Encodings.Web.dll
+F:\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\System.Text.Json.dll
+F:\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\ZstdSharp.dll
+F:\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\runtimes\win-x64\native\comerr64.dll
+F:\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\runtimes\win-x64\native\gssapi64.dll
+F:\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\runtimes\win-x64\native\k5sprt64.dll
+F:\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\runtimes\win-x64\native\krb5_64.dll
+F:\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\runtimes\win-x64\native\krbcc64.dll
+F:\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\runtimes\win\lib\net7.0\System.Management.dll
+F:\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+F:\Hasta Takip sistemi\Hasta Takip sistemi\obj\Debug\net8.0-windows\Hasta Takip sistemi.csproj.AssemblyReference.cache
+F:\Hasta Takip sistemi\Hasta Takip sistemi\obj\Debug\net8.0-windows\Hasta_Takip_sistemi.Ane_Menü.resources
+F:\Hasta Takip sistemi\Hasta Takip sistemi\obj\Debug\net8.0-windows\Hasta_Takip_sistemi.Baslangıc.resources
+F:\Hasta Takip sistemi\Hasta Takip sistemi\obj\Debug\net8.0-windows\Hasta_Takip_sistemi.Login.resources
+F:\Hasta Takip sistemi\Hasta Takip sistemi\obj\Debug\net8.0-windows\Hasta_Takip_sistemi.Properties.Resources.resources
+F:\Hasta Takip sistemi\Hasta Takip sistemi\obj\Debug\net8.0-windows\Hasta Takip sistemi.csproj.GenerateResource.cache
+F:\Hasta Takip sistemi\Hasta Takip sistemi\obj\Debug\net8.0-windows\Hasta Takip sistemi.GeneratedMSBuildEditorConfig.editorconfig
+F:\Hasta Takip sistemi\Hasta Takip sistemi\obj\Debug\net8.0-windows\Hasta Takip sistemi.AssemblyInfoInputs.cache
+F:\Hasta Takip sistemi\Hasta Takip sistemi\obj\Debug\net8.0-windows\Hasta Takip sistemi.AssemblyInfo.cs
+F:\Hasta Takip sistemi\Hasta Takip sistemi\obj\Debug\net8.0-windows\Hasta Takip sistemi.csproj.CoreCompileInputs.cache
+F:\Hasta Takip sistemi\Hasta Takip sistemi\obj\Debug\net8.0-windows\Hasta Ta.C9B41AA8.Up2Date
+F:\Hasta Takip sistemi\Hasta Takip sistemi\obj\Debug\net8.0-windows\Hasta Takip sistemi.dll
+F:\Hasta Takip sistemi\Hasta Takip sistemi\obj\Debug\net8.0-windows\refint\Hasta Takip sistemi.dll
+F:\Hasta Takip sistemi\Hasta Takip sistemi\obj\Debug\net8.0-windows\Hasta Takip sistemi.pdb
+F:\Hasta Takip sistemi\Hasta Takip sistemi\obj\Debug\net8.0-windows\Hasta Takip sistemi.genruntimeconfig.cache
+F:\Hasta Takip sistemi\Hasta Takip sistemi\obj\Debug\net8.0-windows\ref\Hasta Takip sistemi.dll
+D:\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\Hasta Takip sistemi.exe
+D:\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\Hasta Takip sistemi.deps.json
+D:\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\Hasta Takip sistemi.runtimeconfig.json
+D:\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\Hasta Takip sistemi.dll
+D:\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\Hasta Takip sistemi.pdb
+D:\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\BouncyCastle.Cryptography.dll
+D:\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\Google.Protobuf.dll
+D:\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\Guna.UI2.dll
+D:\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\K4os.Compression.LZ4.dll
+D:\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\K4os.Compression.LZ4.Streams.dll
+D:\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\K4os.Hash.xxHash.dll
+D:\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\MySql.Data.dll
+D:\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+D:\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\System.Management.dll
+D:\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\System.Text.Encodings.Web.dll
+D:\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\System.Text.Json.dll
+D:\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\ZstdSharp.dll
+D:\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\runtimes\win-x64\native\comerr64.dll
+D:\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\runtimes\win-x64\native\gssapi64.dll
+D:\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\runtimes\win-x64\native\k5sprt64.dll
+D:\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\runtimes\win-x64\native\krb5_64.dll
+D:\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\runtimes\win-x64\native\krbcc64.dll
+D:\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\runtimes\win\lib\net7.0\System.Management.dll
+D:\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+D:\Hasta Takip sistemi\Hasta Takip sistemi\obj\Debug\net8.0-windows\Hasta Takip sistemi.csproj.AssemblyReference.cache
+D:\Hasta Takip sistemi\Hasta Takip sistemi\obj\Debug\net8.0-windows\Hasta_Takip_sistemi.Ane_Menü.resources
+D:\Hasta Takip sistemi\Hasta Takip sistemi\obj\Debug\net8.0-windows\Hasta_Takip_sistemi.Baslangıc.resources
+D:\Hasta Takip sistemi\Hasta Takip sistemi\obj\Debug\net8.0-windows\Hasta_Takip_sistemi.Login.resources
+D:\Hasta Takip sistemi\Hasta Takip sistemi\obj\Debug\net8.0-windows\Hasta_Takip_sistemi.Properties.Resources.resources
+D:\Hasta Takip sistemi\Hasta Takip sistemi\obj\Debug\net8.0-windows\Hasta Takip sistemi.csproj.GenerateResource.cache
+D:\Hasta Takip sistemi\Hasta Takip sistemi\obj\Debug\net8.0-windows\Hasta Takip sistemi.GeneratedMSBuildEditorConfig.editorconfig
+D:\Hasta Takip sistemi\Hasta Takip sistemi\obj\Debug\net8.0-windows\Hasta Takip sistemi.AssemblyInfoInputs.cache
+D:\Hasta Takip sistemi\Hasta Takip sistemi\obj\Debug\net8.0-windows\Hasta Takip sistemi.AssemblyInfo.cs
+D:\Hasta Takip sistemi\Hasta Takip sistemi\obj\Debug\net8.0-windows\Hasta Takip sistemi.csproj.CoreCompileInputs.cache
+D:\Hasta Takip sistemi\Hasta Takip sistemi\obj\Debug\net8.0-windows\Hasta Ta.C9B41AA8.Up2Date
+D:\Hasta Takip sistemi\Hasta Takip sistemi\obj\Debug\net8.0-windows\Hasta Takip sistemi.dll
+D:\Hasta Takip sistemi\Hasta Takip sistemi\obj\Debug\net8.0-windows\refint\Hasta Takip sistemi.dll
+D:\Hasta Takip sistemi\Hasta Takip sistemi\obj\Debug\net8.0-windows\Hasta Takip sistemi.pdb
+D:\Hasta Takip sistemi\Hasta Takip sistemi\obj\Debug\net8.0-windows\Hasta Takip sistemi.genruntimeconfig.cache
+D:\Hasta Takip sistemi\Hasta Takip sistemi\obj\Debug\net8.0-windows\ref\Hasta Takip sistemi.dll
+C:\Users\Nihat Aslan Atar\Desktop\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\Hasta Takip sistemi.exe
+C:\Users\Nihat Aslan Atar\Desktop\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\Hasta Takip sistemi.deps.json
+C:\Users\Nihat Aslan Atar\Desktop\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\Hasta Takip sistemi.runtimeconfig.json
+C:\Users\Nihat Aslan Atar\Desktop\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\Hasta Takip sistemi.dll
+C:\Users\Nihat Aslan Atar\Desktop\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\Hasta Takip sistemi.pdb
+C:\Users\Nihat Aslan Atar\Desktop\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\BouncyCastle.Cryptography.dll
+C:\Users\Nihat Aslan Atar\Desktop\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\Google.Protobuf.dll
+C:\Users\Nihat Aslan Atar\Desktop\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\Guna.UI2.dll
+C:\Users\Nihat Aslan Atar\Desktop\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\K4os.Compression.LZ4.dll
+C:\Users\Nihat Aslan Atar\Desktop\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\K4os.Compression.LZ4.Streams.dll
+C:\Users\Nihat Aslan Atar\Desktop\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\K4os.Hash.xxHash.dll
+C:\Users\Nihat Aslan Atar\Desktop\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\MySql.Data.dll
+C:\Users\Nihat Aslan Atar\Desktop\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+C:\Users\Nihat Aslan Atar\Desktop\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\System.Management.dll
+C:\Users\Nihat Aslan Atar\Desktop\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\System.Text.Encodings.Web.dll
+C:\Users\Nihat Aslan Atar\Desktop\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\System.Text.Json.dll
+C:\Users\Nihat Aslan Atar\Desktop\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\ZstdSharp.dll
+C:\Users\Nihat Aslan Atar\Desktop\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\runtimes\win-x64\native\comerr64.dll
+C:\Users\Nihat Aslan Atar\Desktop\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\runtimes\win-x64\native\gssapi64.dll
+C:\Users\Nihat Aslan Atar\Desktop\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\runtimes\win-x64\native\k5sprt64.dll
+C:\Users\Nihat Aslan Atar\Desktop\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\runtimes\win-x64\native\krb5_64.dll
+C:\Users\Nihat Aslan Atar\Desktop\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\runtimes\win-x64\native\krbcc64.dll
+C:\Users\Nihat Aslan Atar\Desktop\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\runtimes\win\lib\net7.0\System.Management.dll
+C:\Users\Nihat Aslan Atar\Desktop\Hasta Takip sistemi\Hasta Takip sistemi\bin\Debug\net8.0-windows\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+C:\Users\Nihat Aslan Atar\Desktop\Hasta Takip sistemi\Hasta Takip sistemi\obj\Debug\net8.0-windows\Hasta Takip sistemi.csproj.AssemblyReference.cache
+C:\Users\Nihat Aslan Atar\Desktop\Hasta Takip sistemi\Hasta Takip sistemi\obj\Debug\net8.0-windows\Hasta_Takip_sistemi.Ane_Menü.resources
+C:\Users\Nihat Aslan Atar\Desktop\Hasta Takip sistemi\Hasta Takip sistemi\obj\Debug\net8.0-windows\Hasta_Takip_sistemi.Baslangıc.resources
+C:\Users\Nihat Aslan Atar\Desktop\Hasta Takip sistemi\Hasta Takip sistemi\obj\Debug\net8.0-windows\Hasta_Takip_sistemi.Login.resources
+C:\Users\Nihat Aslan Atar\Desktop\Hasta Takip sistemi\Hasta Takip sistemi\obj\Debug\net8.0-windows\Hasta_Takip_sistemi.Properties.Resources.resources
+C:\Users\Nihat Aslan Atar\Desktop\Hasta Takip sistemi\Hasta Takip sistemi\obj\Debug\net8.0-windows\Hasta Takip sistemi.csproj.GenerateResource.cache
+C:\Users\Nihat Aslan Atar\Desktop\Hasta Takip sistemi\Hasta Takip sistemi\obj\Debug\net8.0-windows\Hasta Takip sistemi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Nihat Aslan Atar\Desktop\Hasta Takip sistemi\Hasta Takip sistemi\obj\Debug\net8.0-windows\Hasta Takip sistemi.AssemblyInfoInputs.cache
+C:\Users\Nihat Aslan Atar\Desktop\Hasta Takip sistemi\Hasta Takip sistemi\obj\Debug\net8.0-windows\Hasta Takip sistemi.AssemblyInfo.cs
+C:\Users\Nihat Aslan Atar\Desktop\Hasta Takip sistemi\Hasta Takip sistemi\obj\Debug\net8.0-windows\Hasta Takip sistemi.csproj.CoreCompileInputs.cache
+C:\Users\Nihat Aslan Atar\Desktop\Hasta Takip sistemi\Hasta Takip sistemi\obj\Debug\net8.0-windows\Hasta Ta.C9B41AA8.Up2Date
+C:\Users\Nihat Aslan Atar\Desktop\Hasta Takip sistemi\Hasta Takip sistemi\obj\Debug\net8.0-windows\Hasta Takip sistemi.dll
+C:\Users\Nihat Aslan Atar\Desktop\Hasta Takip sistemi\Hasta Takip sistemi\obj\Debug\net8.0-windows\refint\Hasta Takip sistemi.dll
+C:\Users\Nihat Aslan Atar\Desktop\Hasta Takip sistemi\Hasta Takip sistemi\obj\Debug\net8.0-windows\Hasta Takip sistemi.pdb
+C:\Users\Nihat Aslan Atar\Desktop\Hasta Takip sistemi\Hasta Takip sistemi\obj\Debug\net8.0-windows\Hasta Takip sistemi.genruntimeconfig.cache
+C:\Users\Nihat Aslan Atar\Desktop\Hasta Takip sistemi\Hasta Takip sistemi\obj\Debug\net8.0-windows\ref\Hasta Takip sistemi.dll
